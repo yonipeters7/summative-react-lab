@@ -1,0 +1,104 @@
+.product-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.product-view-mode h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.product-price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #28a745;
+  margin-bottom: 15px;
+}
+
+.product-description {
+  color: #666;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.product-category {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.product-stock {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.low-stock {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+.card-actions {
+  margin-top: 15px;
+}
+
+.btn-edit {
+  background-color: #ffc107;
+  color: #333;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-edit:hover {
+  background-color: #e0a800;
+}
+
+.btn-save {
+  background-color: #28a745;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.btn-save:hover {
+  background-color: #218838;
+}
+
+.btn-cancel {
+  background-color: #6c757d;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-cancel:hover {
+  background-color: #545b62;
+}
+
+.product-edit-mode .edit-field {
+  margin-bottom: 15px;
+}
+
+.product-edit-mode label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.product-edit-mode input,
+.product-edit-mode textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}

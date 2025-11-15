@@ -1,0 +1,36 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Wireless Mouse",
+      "price": 29.99,
+      "description": "Ergonomic wireless mouse with USB receiver",
+      "category": "Electronics",
+      "stock": 45
+    },
+    {
+      "id": "2",
+      "name": "Mechanical Keyboard",
+      "price": 89.99,
+      "description": "RGB mechanical keyboard with blue switches",
+      "category": "Electronics",
+      "stock": 23
+    },
+    {
+      "id": "3",
+      "name": "USB-C Cable",
+      "price": 12.99,
+      "description": "6ft USB-C charging cable",
+      "category": "Accessories",
+      "stock": 100
+    },
+    {
+      "id": "f536",
+      "name": "eggs",
+      "price": 2,
+      "description": "eggs",
+      "category": "food",
+      "stock": 1
+    }
+  ]
+}
